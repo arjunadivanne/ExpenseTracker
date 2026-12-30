@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #e5e1ce;
+  --surface: #edeadf;
+  --surface-strong: #f4f2e8;
+  --ink: #2d2b28;
+  --ink-muted: #625d52;
+  --accent: #c24800;
+  --accent-bright: #ff5e00;
+  --line: rgba(45, 43, 40, 0.28);
+}
+
+.dark {
+  --bg: #23211e;
+  --surface: #2d2b28;
+  --surface-strong: #35322e;
+  --ink: #e5e1ce;
+  --ink-muted: #b5ae9a;
+  --accent: #f06418;
+  --accent-bright: #ff7a2e;
+  --line: rgba(229, 225, 206, 0.24);
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+    transition: background-color 200ms ease, color 200ms ease;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.editorial-card {
+  background-color: var(--surface);
+  border: 1px solid var(--line);
+}
+
+.editorial-line {
+  border-color: var(--line);
+}
+
+.editorial-input {
+  background-color: var(--surface-strong);
+  border: 1px solid var(--line);
+  color: var(--ink);
+}
+
+.editorial-input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.editorial-pill {
+  border: 1px solid var(--ink);
+  color: var(--ink);
+  transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+}
+
+.editorial-pill:hover {
+  background-color: var(--ink);
+  color: var(--bg);
+}
+
+.editorial-pill-solid {
+  background-color: var(--accent);
+  border: 1px solid var(--accent);
+  color: #f4f2e8;
+  transition: opacity 150ms ease, transform 150ms ease;
+}
+
+.editorial-pill-solid:hover {
+  opacity: 0.92;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
